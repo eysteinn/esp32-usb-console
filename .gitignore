@@ -1,0 +1,68 @@
+# ESP-IDF build system
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ESP32 specific
+managed_components/
+.managed_components
+
+# Flash download tool artifacts
+*.bin
+*.elf
+*.map
+flash_project_args
+flasher_args.json
+
+# Test artifacts
+test_results/
+*.pcap
+
+# Documentation build
+docs/_build/
+docs/doxygen-warning-log.txt
+
+# Custom test scripts output
+test_output.txt
+stream_output.bin
